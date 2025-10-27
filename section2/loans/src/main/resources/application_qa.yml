@@ -9,10 +9,10 @@ build:
   version: "2.0"
 
 
-cards:
-  message: "Welcome to EazyBank cards related QA APIs "
+loans:
+  message: "Welcome to EazyBank LOANS related QA APIs "
   contactDetails:
-    name: "John Doe - QA-Lead CARDS-MS"
+    name: "John Doe - QA-Lead LOANS-MS"
     email: "john@eazybank.com"
   onCallSupport:
     - (555) 555-1234
